@@ -27,7 +27,7 @@
 
 **演示视频 / Demo**
 
-https://github.com/user-attachments/assets/e82f2546-9120-47f5-b40c-908c3c6e6f5b
+https://github.com/user-attachments/assets/4e8ca8cd-87db-4c41-9804-42c254d71ea7
 
 <table align="center">
 <tr>
